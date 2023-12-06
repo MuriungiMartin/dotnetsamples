@@ -199,7 +199,6 @@ samples/framework/docker/MVCRandomAnswerGenerator/containerImage
 _dependentPackages/
 
 # Visual Studio Code
-.vscode/
 
 # Ionide
 .ionide/
@@ -214,3 +213,4 @@ machine-learning/tutorials/**/IrisClusteringModel.zip
 machine-learning/tutorials/**/MovieRecommenderModel.zip
 
 /azure/sdk-identity-resources-storage/Properties/launchSettings.json
+config.bat
